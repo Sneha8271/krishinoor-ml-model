@@ -1,0 +1,16 @@
+# Large model files
+best_model.pth
+checkpoint.pth
+model_mobile.ptl
+*.pth
+*.ptl
+
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# Data folder (too large for GitHub)
+data/
+*.zip
+*.tar.gz

@@ -1,0 +1,13 @@
+torch
+torchvision
+kaggle
+matplotlib
+pandas
+numpy
+scikit-learn
+tqdm
+onnx
+onnxscript
+fastapi
+uvicorn
+python-multipart
